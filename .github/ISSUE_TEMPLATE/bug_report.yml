@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a bug in an hongkongkiwi-opnsense project
+labels: ["bug"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository / Plugin
+      description: Which repository or package is affected?
+      placeholder: hongkongkiwi-opnsense/opnsense-os-…
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened vs. what you expected?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: OPNsense version, package version, and any relevant upstream version
+      placeholder: OPNsense 25.1, os-… 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Output
+      description: Relevant logs or command output (redact any private data, tokens, or keys)
+      render: text

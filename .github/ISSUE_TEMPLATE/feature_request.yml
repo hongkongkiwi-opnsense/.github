@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest an improvement for an hongkongkiwi-opnsense project
+labels: ["enhancement"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository / Plugin
+      description: Which repository or package is this for?
+      placeholder: hongkongkiwi-opnsense/opnsense-os-…
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Describe the feature and why it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any existing workaround or alternative approach?

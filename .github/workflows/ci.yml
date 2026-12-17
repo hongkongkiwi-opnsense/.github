@@ -1,0 +1,59 @@
+name: Organization Profile CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (SHA-256)
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git fetch --depth=1 origin "refs/pull/${{ github.event.number }}/head"
+          else
+            git fetch --depth=1 origin "${{ github.sha }}"
+          fi
+          git checkout --detach FETCH_HEAD
+      - name: Validate organization profile
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, subprocess, sys
+          profile = pathlib.Path("profile/README.md")
+          text = profile.read_text()
+          errors = []
+          for bad in ("hongkongkiwi-home", "hongkongkiwi/opnsense", "/Users/", "/users/"):
+              if bad.lower() in text.lower():
+                  errors.append(f"forbidden reference: {bad}")
+          for required in ("Public Repositories", "Released Plugins & Appliances", "In Active Development"):
+              if required not in text:
+                  errors.append(f"missing section: {required}")
+          repos = sorted(set(re.findall(r"https://github\.com/hongkongkiwi-opnsense/([A-Za-z0-9_.-]+)", text)))
+          if not repos:
+              errors.append("no repository links found")
+          for repo in repos:
+              r = subprocess.run(["gh", "api", f"repos/hongkongkiwi-opnsense/{repo}", "--jq", ".private"],
+                                 capture_output=True, text=True)
+              if r.returncode != 0:
+                  errors.append(f"unresolvable repo link: {repo}: {r.stderr.strip()}")
+              elif r.stdout.strip() != "false":
+                  errors.append(f"private repo linked: {repo}")
+          if errors:
+              print("\n".join(errors), file=sys.stderr)
+              sys.exit(1)
+          print(f"profile OK ({len(repos)} public repos linked)")
+          PY

@@ -73,7 +73,12 @@ These repositories automatically join [`opnsense-packages`](https://github.com/h
 | --- | --- | --- |
 | [`opnsense-os-rustpbx`](https://github.com/hongkongkiwi-opnsense/opnsense-os-rustpbx) | `os-rustpbx` | Managed [RustPBX](https://github.com/restsend/rustpbx) SIP PBX and WebRTC registrar plugin for OPNsense |
 | [`opnsense-os-wechat-bridge`](https://github.com/hongkongkiwi-opnsense/opnsense-os-wechat-bridge) | `os-wechat-bridge` | Always-on pure-Rust WeChat (iLink Bot API) bridge with QR login, REST + SSE API, and signed webhooks |
-| [`opnsense-os-smartone-aon-bridge`](https://github.com/hongkongkiwi-opnsense/opnsense-os-smartone-aon-bridge) | `os-smartone-aon-bridge` | SmarTone Add-on Numbers SMS bridge to WhatsApp (WAHA) |
+
+### Planned / Design Stubs
+
+| Repository | Package | Description |
+| --- | --- | --- |
+| [`opnsense-os-routerchat`](https://github.com/hongkongkiwi-opnsense/opnsense-os-routerchat) | `os-routerchat` (planned) | ChatOps assistant for managing and configuring an OPNsense router — planning stub; no code or package yet |
 
 ---
 
