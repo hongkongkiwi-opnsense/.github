@@ -66,7 +66,7 @@ These repositories automatically join [`opnsense-packages`](https://github.com/h
 | Repository | Package | Description |
 | --- | --- | --- |
 | [`opnsense-os-unifi-frontend`](https://github.com/hongkongkiwi-opnsense/opnsense-os-unifi-frontend) | `os-unifi-frontend` | Manage an existing UniFi Network Application from OPNsense with an embedded console, dashboard widget, and MCP server |
-| [`opnsense-os-routerchat`](https://github.com/hongkongkiwi-opnsense/opnsense-os-routerchat) | `os-routerchat` | On-router Rust ChatOps assistant: chat UI, multi-provider LLM tools, and reviewed change plans with snapshots, rollback and audit |
+| [`opnsense-os-routerchat`](https://github.com/hongkongkiwi-opnsense/opnsense-os-routerchat) | `os-routerchat` | On-router Rust ChatOps assistant: chat UI, multi-provider LLM tools, rich diagram/widget artifacts, token savers, proxy support, and reviewed change plans with snapshots, rollback and audit |
 | [`opnsense-os-anisette-v3-server`](https://github.com/hongkongkiwi-opnsense/opnsense-os-anisette-v3-server) | `os-anisette-v3-server` | Self-hosted Anisette v3 server for SideStore, LiveContainer and AltServer |
 
 #### Communications & Bridges
