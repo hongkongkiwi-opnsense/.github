@@ -60,6 +60,12 @@ These repositories automatically join [`opnsense-packages`](https://github.com/h
 | [`opnsense-os-proxycheap`](https://github.com/hongkongkiwi-opnsense/opnsense-os-proxycheap) | `os-proxycheap` | Proxy-Cheap account sync, upstream SOCKS5/HTTP proxies, and PF + Xray-core policy routing |
 | [`opnsense-os-turn`](https://github.com/hongkongkiwi-opnsense/opnsense-os-turn) | `os-turn` | Authenticated STUN/TURN server for WebRTC signalling (`coturn` or bundled Rust `turn-rs` engine) |
 
+#### AI & LLM Gateways
+
+| Repository | Package | Description |
+| --- | --- | --- |
+| [`opnsense-os-cliproxyapi`](https://github.com/hongkongkiwi-opnsense/opnsense-os-cliproxyapi) | `os-cliproxyapi` | AI API gateway bundling CLIProxyAPI and CLIProxyAPIPlus with GUI-generated v8 config, client API keys, OAuth login helpers, and syslog/dashboard integration |
+
 #### Infrastructure, Auth & Management
 
 | Repository | Package | Description |
