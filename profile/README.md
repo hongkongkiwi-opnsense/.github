@@ -47,6 +47,7 @@ pkg install os-rustdesk-server os-whatsapp-bridge
 | [`opnsense-os-whatsapp-bridge`](https://github.com/hongkongkiwi-opnsense/opnsense-os-whatsapp-bridge) | `os-whatsapp-bridge` | Always-on pure-Rust WhatsApp bridge with QR/pairing UI, REST + SSE API, and signed webhooks | [`v1.2.1`](https://github.com/hongkongkiwi-opnsense/opnsense-os-whatsapp-bridge/releases/latest) *(in catalog)* |
 | [`opnsense-huawei-fibre-modem`](https://github.com/hongkongkiwi-opnsense/opnsense-huawei-fibre-modem) | `os-huawei-fibre-modem` | Huawei EchoLife & OptiXstar fibre ONT modem optical telemetry, Ethernet stats, controls, and dashboard widgets | [`v0.7.0`](https://github.com/hongkongkiwi-opnsense/opnsense-huawei-fibre-modem/releases/latest) |
 | [`opnsense-os-authmonkey`](https://github.com/hongkongkiwi-opnsense/opnsense-os-authmonkey) | `os-authmonkey` | Self-hosted Rust identity provider, forward-auth SSO, OAuth 2.1 server for MCP, own user database with Google/GitHub/OIDC and magic-link login | [`v0.4.2`](https://github.com/hongkongkiwi-opnsense/opnsense-os-authmonkey/releases/latest) |
+| [`opnsense-os-cliproxyapi`](https://github.com/hongkongkiwi-opnsense/opnsense-os-cliproxyapi) | `os-cliproxyapi` | AI API gateway bundling CLIProxyAPI and CLIProxyAPIPlus with GUI-generated v8 config, client API keys, OAuth login helpers, and syslog/dashboard integration | [`v1.0.0`](https://github.com/hongkongkiwi-opnsense/opnsense-os-cliproxyapi/releases/latest) *(in catalog)* |
 
 ### In Active Development
 
@@ -59,12 +60,6 @@ These repositories automatically join [`opnsense-packages`](https://github.com/h
 | [`opnsense-os-stealth-tunnels`](https://github.com/hongkongkiwi-opnsense/opnsense-os-stealth-tunnels) | `os-stealth-tunnels` | Unified Rust daemon & OPNsense plugin for VLESS+Reality, Hysteria2, AmneziaWG, and residential exit-node failover |
 | [`opnsense-os-proxycheap`](https://github.com/hongkongkiwi-opnsense/opnsense-os-proxycheap) | `os-proxycheap` | Proxy-Cheap account sync, upstream SOCKS5/HTTP proxies, and PF + Xray-core policy routing |
 | [`opnsense-os-turn`](https://github.com/hongkongkiwi-opnsense/opnsense-os-turn) | `os-turn` | Authenticated STUN/TURN server for WebRTC signalling (`coturn` or bundled Rust `turn-rs` engine) |
-
-#### AI & LLM Gateways
-
-| Repository | Package | Description |
-| --- | --- | --- |
-| [`opnsense-os-cliproxyapi`](https://github.com/hongkongkiwi-opnsense/opnsense-os-cliproxyapi) | `os-cliproxyapi` | AI API gateway bundling CLIProxyAPI and CLIProxyAPIPlus with GUI-generated v8 config, client API keys, OAuth login helpers, and syslog/dashboard integration |
 
 #### Infrastructure, Auth & Management
 
