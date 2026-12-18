@@ -45,6 +45,8 @@ pkg install os-rustdesk-server os-whatsapp-bridge
 | [`opnsense-os-huawei-fibre-modem`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-huawei-fibre-modem) | `os-huawei-fibre-modem` | Huawei EchoLife & OptiXstar fibre ONT modem optical telemetry, Ethernet stats, controls, and dashboard widgets | [`v0.7.0`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-huawei-fibre-modem/releases/latest) *(in catalog)* |
 | [`opnsense-os-authmonkey`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-authmonkey) | `os-authmonkey` | Self-hosted Rust identity provider, forward-auth SSO, OAuth 2.1 server for MCP, own user database with Google/GitHub/OIDC and magic-link login | [`v0.4.2`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-authmonkey/releases/latest) *(in catalog)* |
 | [`opnsense-os-cliproxyapi`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-cliproxyapi) | `os-cliproxyapi` | AI API gateway bundling CLIProxyAPI and CLIProxyAPIPlus with GUI-generated v8 config, client API keys, OAuth login helpers, and syslog/dashboard integration | [`v1.0.0`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-cliproxyapi/releases/latest) *(in catalog)* |
+| [`opnsense-os-codex-as-api`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-codex-as-api) | `os-codex-as-api` | ChatGPT/Codex OAuth as an OpenAI and Anthropic compatible API server (Rust) | [`v0.1.0`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-codex-as-api/releases/latest) *(in catalog)* |
+| [`opnsense-os-gemini-web2api`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-gemini-web2api) | `os-gemini-web2api` | Gemini web to OpenAI-compatible, native Gemini and MCP API server | [`v0.1.0`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-gemini-web2api/releases/latest) *(in catalog)* |
 
 ### In Active Development
 
@@ -65,13 +67,6 @@ These repositories automatically join [`opnsense-packages`](https://github.com/h
 | [`opnsense-os-unifi-frontend`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-unifi-frontend) | `os-unifi-frontend` | Manage an existing UniFi Network Application from OPNsense with an embedded console, dashboard widget, and MCP server |
 | [`opnsense-os-routerchat`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-routerchat) | `os-routerchat` | On-router Rust ChatOps assistant: chat UI, multi-provider LLM tools, rich diagram/widget artifacts, token savers, proxy support, and reviewed change plans with snapshots, rollback and audit |
 | [`opnsense-os-anisette-v3-server`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-anisette-v3-server) | `os-anisette-v3-server` | Self-hosted Anisette v3 server for SideStore, LiveContainer and AltServer |
-
-#### AI & API Gateways
-
-| Repository | Package | Description |
-| --- | --- | --- |
-| [`opnsense-os-codex-as-api`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-codex-as-api) | `os-codex-as-api` | ChatGPT/Codex OAuth as an OpenAI and Anthropic compatible API server (Rust) |
-| [`opnsense-os-gemini-web2api`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-gemini-web2api) | `os-gemini-web2api` | Gemini web to OpenAI-compatible, native Gemini and MCP API server |
 
 #### Communications & Bridges
 
