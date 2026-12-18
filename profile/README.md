@@ -66,6 +66,13 @@ These repositories automatically join [`opnsense-packages`](https://github.com/h
 | [`opnsense-os-routerchat`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-routerchat) | `os-routerchat` | On-router Rust ChatOps assistant: chat UI, multi-provider LLM tools, rich diagram/widget artifacts, token savers, proxy support, and reviewed change plans with snapshots, rollback and audit |
 | [`opnsense-os-anisette-v3-server`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-anisette-v3-server) | `os-anisette-v3-server` | Self-hosted Anisette v3 server for SideStore, LiveContainer and AltServer |
 
+#### AI & API Gateways
+
+| Repository | Package | Description |
+| --- | --- | --- |
+| [`opnsense-os-codex-as-api`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-codex-as-api) | `os-codex-as-api` | ChatGPT/Codex OAuth as an OpenAI and Anthropic compatible API server (Rust) |
+| [`opnsense-os-gemini-web2api`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-gemini-web2api) | `os-gemini-web2api` | Gemini web to OpenAI-compatible, native Gemini and MCP API server |
+
 #### Communications & Bridges
 
 | Repository | Package | Description |
@@ -89,6 +96,8 @@ These repositories automatically join [`opnsense-packages`](https://github.com/h
 | [`rustpbx`](https://github.com/hongkongkiwi-selfhosted/truenas-packages/tree/main/apps/rustpbx) | `ghcr.io/restsend/rustpbx` | SIP PBX, registrar and WebRTC gateway |
 | [`turn`](https://github.com/hongkongkiwi-selfhosted/truenas-packages/tree/main/apps/turn) | `coturn/coturn` | Authenticated STUN/TURN relay for WebRTC |
 | [`anisette-v3-server`](https://github.com/hongkongkiwi-selfhosted/truenas-packages/tree/main/apps/anisette-v3-server) | `dadoum/anisette-v3-server` | Anisette v3 server for SideStore, LiveContainer and AltServer |
+| [`codex-as-api`](https://github.com/hongkongkiwi-selfhosted/truenas-packages/tree/main/apps/codex-as-api) | `ghcr.io/hongkongkiwi-ai-lab/codex-as-api` | ChatGPT/Codex OAuth as OpenAI/Anthropic-compatible API server |
+| [`gemini-web2api`](https://github.com/hongkongkiwi-selfhosted/truenas-packages/tree/main/apps/gemini-web2api) | `ghcr.io/hongkongkiwi-ai-lab/gemini-web2api-go` | Gemini web to OpenAI-compatible, native Gemini and MCP API server |
 
 Install by pasting the app's `compose.yaml` into TrueNAS SCALE **Apps → Custom App**; see the catalog README for paths and per-app notes.
 
