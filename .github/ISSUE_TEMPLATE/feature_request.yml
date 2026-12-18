@@ -1,5 +1,5 @@
 name: Feature Request
-description: Suggest an improvement for an hongkongkiwi-opnsense project
+description: Suggest an improvement for an hongkongkiwi-selfhosted project
 labels: ["enhancement"]
 body:
   - type: input
@@ -7,7 +7,7 @@ body:
     attributes:
       label: Repository / Plugin
       description: Which repository or package is this for?
-      placeholder: hongkongkiwi-opnsense/opnsense-os-…
+      placeholder: hongkongkiwi-selfhosted/opnsense-os-…
     validations:
       required: true
   - type: textarea

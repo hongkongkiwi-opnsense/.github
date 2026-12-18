@@ -1,10 +1,10 @@
 # Contributing
 
-Thanks for helping improve the hongkongkiwi-opnsense plugins. Each project has its own focused test commands documented in its README and enforced by its GitHub workflow.
+Thanks for helping improve the hongkongkiwi-selfhosted projects. Each project has its own focused test commands documented in its README and enforced by its GitHub workflow.
 
 ## General checklist
 
-1. Fork or branch from `main` and keep changes focused on one plugin or concern.
+1. Fork or branch from `main` and keep changes focused on one plugin, app, or concern.
 2. Run the repository's documented PHP, shell, XML/JSON, Rust, Python, and/or template tests before opening a pull request.
 3. Update the repository README and CHANGELOG when behavior, configuration, or installation changes.
 4. Never commit secrets, private keys, certificates, `/conf/config.xml` backups, logs, state data, `dist/` outputs, or `target/` build artifacts.

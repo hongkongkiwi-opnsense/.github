@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report a bug in an hongkongkiwi-opnsense project
+description: Report a bug in an hongkongkiwi-selfhosted project
 labels: ["bug"]
 body:
   - type: input
@@ -7,7 +7,7 @@ body:
     attributes:
       label: Repository / Plugin
       description: Which repository or package is affected?
-      placeholder: hongkongkiwi-opnsense/opnsense-os-…
+      placeholder: hongkongkiwi-selfhosted/opnsense-os-…
     validations:
       required: true
   - type: textarea

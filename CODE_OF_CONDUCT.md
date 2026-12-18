@@ -1,6 +1,6 @@
 # Community Code of Conduct
 
-We want the hongkongkiwi-opnsense projects to be welcoming, practical, and respectful communities for everyone, regardless of experience level, background, or identity.
+We want the hongkongkiwi-selfhosted projects to be welcoming, practical, and respectful communities for everyone, regardless of experience level, background, or identity.
 
 ## Expected Behavior
 

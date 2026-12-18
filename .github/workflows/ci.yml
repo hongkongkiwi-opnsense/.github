@@ -39,14 +39,17 @@ jobs:
           for bad in ("hongkongkiwi-home", "hongkongkiwi/opnsense", "/Users/", "/users/"):
               if bad.lower() in text.lower():
                   errors.append(f"forbidden reference: {bad}")
-          for required in ("Public Repositories", "Released Plugins & Appliances", "In Active Development"):
+          for required in ("OPNsense Plugins", "Released Plugins & Appliances", "In Active Development", "TrueNAS Apps", "Shared Tooling"):
               if required not in text:
                   errors.append(f"missing section: {required}")
-          repos = sorted(set(re.findall(r"https://github\.com/hongkongkiwi-opnsense/([A-Za-z0-9_.-]+)", text)))
+          for bad in ("hongkongkiwi-opnsense",):
+              if bad in text:
+                  errors.append(f"stale org reference: {bad}")
+          repos = sorted(set(re.findall(r"https://github\.com/hongkongkiwi-selfhosted/([A-Za-z0-9_.-]+)", text)))
           if not repos:
               errors.append("no repository links found")
           for repo in repos:
-              r = subprocess.run(["gh", "api", f"repos/hongkongkiwi-opnsense/{repo}", "--jq", ".private"],
+              r = subprocess.run(["gh", "api", f"repos/hongkongkiwi-selfhosted/{repo}", "--jq", ".private"],
                                  capture_output=True, text=True)
               if r.returncode != 0:
                   errors.append(f"unresolvable repo link: {repo}: {r.stderr.strip()}")
